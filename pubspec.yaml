@@ -1,0 +1,39 @@
+# This is a Flutter project for Community Safety App
+# See https://flutter.dev/docs/development/packages-and-plugins/using-packages
+
+name: smart_community_safety_app
+description: A new Flutter project for Community Safety App
+publish_to: 'none' # Private project, not to be published on pub.dev
+
+# Version of the application
+version: 1.0.0+1
+
+# Dart SDK environment
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+# Dependencies for your application
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Cupertino icons for iOS style icons
+  cupertino_icons: ^1.0.5
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+
+# Development dependencies
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0 # Recommended lint rules for Flutter
+
+# Flutter-specific settings
+flutter:
+
+  # Enables material design widgets
+  uses-material-design: true
+
+
+  assets:
+    - assets/images/community_logo.jpeg
